@@ -63,7 +63,7 @@ Rad istražuje odnos dizajnera vizualnih komunikacija i digitalnih alata koje ko
 
   {
     tab: "Tereza Šestanović",
-    link: "radovi/garza.mp4",
+    link: "radovi/Garza.mp4",
     info: [
       ["Studentica", "Tereza Šestanović"],
       ["Naziv rada", "GARZA – digitalna platforma za istraživanje lokalne baštine Lumbarde"],
