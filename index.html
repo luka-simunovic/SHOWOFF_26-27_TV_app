@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <title>SHOWOFF</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="fonts/Mattone-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="folder" id="folder"></div>
+
+  <main class="stage" id="stage">
+    <div class="work" id="work"></div>
+    <div class="sheet" id="sheet"></div>
+  </main>
+
+  <div class="shade" id="shade"></div>
+
+  <nav class="tabs" id="tabs" aria-label="Radovi"></nav>
+
+  <section class="info" id="info" aria-live="polite">
+    <div class="info-text" id="infoText" tabindex="-1"></div>
+  </section>
+
+  <button class="arrow" id="arrow" type="button" aria-controls="info">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M44 24H6M22 7 5 24l17 17"/></svg>
+  </button>
+
+  <button class="fullscreen" id="fullscreen" type="button" aria-label="Cijeli zaslon">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8V2h6M16 2h6v6M22 16v6h-6M8 22H2v-6"/></svg>
+  </button>
+  <div class="exit-corner" id="exitCorner"></div>
+
+  <script src="works.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
